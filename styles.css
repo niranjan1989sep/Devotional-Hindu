@@ -1,0 +1,184 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+header {
+    background-color: #5d0f66; /* A devotional purple/maroon */
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+nav {
+    display: flex; /* Arrange links in a row */
+    justify-content: center;
+    background-color: #333;
+    padding: 10px 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none; /* Remove underline */
+    padding: 10px 25px;
+    margin: 0 5px;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+nav a:hover {
+    background-color: #7a1c85; /* Lighter shade on hover */
+}
+
+main {
+    padding: 20px;
+    max-width: 900px;
+    margin: 20px auto;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+section {
+    padding: 20px 0;
+    border-bottom: 1px dashed #ccc; /* Separator for sections */
+}
+
+section:last-child {
+    border-bottom: none;
+}
+
+h2 {
+    color: #5d0f66;
+    border-bottom: 2px solid #5d0f66;
+    padding-bottom: 5px;
+}
+
+.note-content {
+    margin-top: 15px;
+    line-height: 1.6;
+}
+
+footer {
+    text-align: center;
+    padding: 10px;
+    background-color: #333;
+    color: white;
+    margin-top: 20px;
+}
+
+/* --- Styling for the Lord Shiva Tab (Two-Column Layout) --- */
+
+.shiva-container {
+    display: flex; /* Enables Flexbox for columns */
+    gap: 20px; /* Space between the image and the notes */
+    align-items: flex-start; /* Aligns content to the top */
+    padding-top: 15px;
+}
+
+.shiva-image {
+    flex: 0 0 250px; /* Fix the width of the image column */
+    text-align: center;
+}
+
+.shiva-notes {
+    flex-grow: 1; /* Allow the notes column to take up the remaining space */
+}
+
+/* Styling for the visual placeholder */
+.image-placeholder {
+    width: 250px;
+    height: 250px;
+    background-color: #e0e0e0;
+    border: 1px solid #ccc;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #666;
+    font-size: 14px;
+    margin: 0 auto 10px;
+    border-radius: 5px;
+}
+
+.caption {
+    font-style: italic;
+    color: #777;
+    margin-top: 5px;
+}
+
+/* --- Styling for the Lord Ayyappa Tab (Two-Column Layout) --- */
+
+.ayyappa-container {
+    display: flex; /* Enables Flexbox for columns */
+    gap: 20px; /* Space between the image and the notes */
+    align-items: flex-start; /* Aligns content to the top */
+    padding-top: 15px;
+}
+
+.ayyappa-image {
+    flex: 0 0 250px; /* Fix the width of the image column */
+    text-align: center;
+}
+
+.ayyappa-notes {
+    flex-grow: 1; /* Allow the notes column to take up the remaining space */
+}
+
+/* Styling for the visual placeholder - Using a slightly different color for distinction */
+.image-placeholder-ayyappa {
+    width: 250px;
+    height: 250px;
+    background-color: #d8e6f0; /* A light blue/gray color */
+    border: 1px solid #a9c6d8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #4a6c80;
+    font-size: 14px;
+    margin: 0 auto 10px;
+    border-radius: 5px;
+}
+
+/* --- New Image Sizing Rule --- */
+.deity-image {
+    max-width: 100%; /* Ensures the image doesn't overflow its parent container */
+    height: auto;   /* Maintains the image's aspect ratio */
+    display: block; /* Removes any extra space below the image */
+    border-radius: 5px; /* Makes the image corners soft, matching the box structure */
+}
+
+/* --- Styling for the Home Tab --- */
+
+.intro-text {
+    font-style: italic;
+    color: #5d0f66; /* Matching the header color */
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.home-notes-container {
+    background-color: #f7f7f7; /* Light background for the box */
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-left: 5px solid #5d0f66; /* A subtle, colorful left border */
+    border-radius: 5px;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.home-notes-container h3 {
+    color: #444;
+    margin-top: 0;
+    border-bottom: 1px dashed #ccc;
+    padding-bottom: 10px;
+}
+
+.home-notes-container ul {
+    padding-left: 20px;
+}
+
+.home-notes-container li {
+    margin-bottom: 8px;
+}

@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Devotional Notes</title>
+    <link rel="stylesheet" href="styles.css"> </head>
+<body>
+
+    <header>
+        <h1>My Devotional Notes</h1>
+    </header>
+
+	<nav>
+        <a href="#home" class="nav-link active" data-tab="home">Home</a>
+        <a href="#shiva" class="nav-link" data-tab="shiva">Lord Shiva</a>
+        <a href="#ayyappa" class="nav-link" data-tab="ayyappa">Lord Ayyappa</a>
+    </nav>
+
+    <main>
+		<section id="home">
+            <h2>🏠 Welcome to My Devotional Notes</h2>
+            <p class="intro-text">
+                This space is dedicated to spiritual contemplation and notes on the divine forms of Hindu deities.
+            </p>
+
+            <div class="home-notes-container">
+                <h3>Today's Reflection</h3>
+                <div class="note-content">
+                    <p>The practice of **Bhakti Yoga** emphasizes love and devotion as the path to spiritual liberation. Remember that devotion is a daily practice, not just a monumental effort.</p>
+                    <ul>
+                        <li>**Morning:** Set aside 15 minutes for peaceful chanting.</li>
+                        <li>**Evening:** Read a passage from scripture or spiritual text.</li>
+                        <li>**Daily:** Practice mindfulness in all actions.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+		<section id="shiva">
+            <h2>🔱 Lord Shiva Notes</h2>
+            
+            <div class="shiva-container">
+                <div class="shiva-image">
+					<img src="shiva.jpg" alt="A depiction of Lord Shiva" class="deity-image">
+                    <p class="caption">Om Namah Shivaya</p>
+                </div>
+                
+                <div class="shiva-notes">
+                    <div class="note-content">
+                        <h3>Maha Shivaratri Significance</h3>
+                        <p>Maha Shivaratri marks the overcoming of darkness and ignorance. It's the night Shiva performs the cosmic dance, the Tandava.</p>
+                        
+                        <h3>Iconography</h3>
+                        <p>Shiva is often depicted with a third eye (the eye of wisdom), a crescent moon, the river Ganga flowing from his hair, and a serpent around his neck.</p>
+                        
+                        <h3>Mantra</h3>
+                        <p>The Panchakshara Mantra: Om Namah Shivaya.</p>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+		<section id="ayyappa">
+            <h2>🙏 Lord Ayyappa Notes</h2>
+
+            <div class="ayyappa-container">
+                <div class="ayyappa-image">
+					<img src="ayyappa.jpg" alt="A depiction of Lord Ayyappa" class="deity-image">
+                    <p class="caption">Swamiye Saranam Ayyappa</p>
+                </div>
+
+                <div class="ayyappa-notes">
+                    <div class="note-content">
+                        <h3>Sabarimala Pilgrimage</h3>
+                        <p>The pilgrimage is characterized by a strict 41-day Vratam (penance) and the carrying of the Irumudi Kettu (two-part bundle) to the temple.</p>
+
+                        <h3>Dharma Sastha</h3>
+                        <p>Lord Ayyappa is revered as Dharma Sastha, the guardian of Dharma. His mantra emphasizes the unity of all creation.</p>
+
+                        <h3>Virtues</h3>
+                        <p>The essence of the journey is to realize the oneness of the worshipper and the worshipped, expressed as 'Tat Tvam Asi' (Thou Art That).</p>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Devotional Notes. All Rights Reserved.</p>
+    </footer>
+	
+	<script>
+        function updateActiveTab() {
+            // 1. Get the current hash from the URL (e.g., "#shiva")
+            let currentHash = window.location.hash || '#home'; 
+            
+            // If hash is empty, default to #home
+            if (currentHash === '') {
+                currentHash = '#home';
+            }
+
+            // 2. Remove 'active' class from all links
+            document.querySelectorAll('.nav-link').forEach(link => {
+                link.classList.remove('active');
+            });
+
+            // 3. Add 'active' class to the link matching the hash
+            const activeLink = document.querySelector(`a[href="${currentHash}"]`);
+            if (activeLink) {
+                activeLink.classList.add('active');
+            }
+        }
+
+        // Run the function when the page loads
+        updateActiveTab();
+
+        // Run the function every time the hash changes (when a tab is clicked)
+        window.addEventListener('hashchange', updateActiveTab);
+
+        // Run the function when a tab is clicked, in case hashchange isn't enough
+        document.querySelectorAll('.nav-link').forEach(link => {
+            link.addEventListener('click', () => {
+                // Wait briefly for the hash to update, then run the function
+                setTimeout(updateActiveTab, 0); 
+            });
+        });
+    </script>
+</body>
+</html>
